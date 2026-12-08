@@ -12,6 +12,3 @@ d22_wb01.jpg,Kiểm tra phạm vi pose 17 điểm,confirmed,Có một skeleton p
 d22_wb03.jpg,Kiểm tra phạm vi pose 17 điểm,confirmed,Có hai skeleton person và khớp ghế S3/S5; checker không báo lỗi pose.,Thành viên 4
 d22_wb04.jpg,Kiểm tra phạm vi pose 17 điểm,confirmed,Có một skeleton person cho trẻ ở ghế S3; checker không báo lỗi pose.,Thành viên 4
 d22_wb05.jpg,Kiểm tra phạm vi pose 17 điểm,confirmed,Có một skeleton person cho trẻ ở ghế S3; checker không báo lỗi pose.,Thành viên 4
-oms_duc.xml,Metadata CVAT tồn tại,open,File export trước review chứa khối <meta>; cần chạy strip-metadata trước nộp cuối và kiểm tra lại XML.,Thành viên 4
-oms_doclap_duc.xml,Metadata CVAT tồn tại,open,File export trước review chứa khối <meta>; cần chạy strip-metadata trước nộp cuối và kiểm tra lại XML.,Thành viên 4
-pose_duc.xml,Metadata CVAT tồn tại,open,File export trước review chứa khối <meta>; cần chạy strip-metadata trước nộp cuối và kiểm tra lại XML.,Thành viên 4
