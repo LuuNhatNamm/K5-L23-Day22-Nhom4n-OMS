@@ -1,0 +1,7 @@
+image,issue,status,reason,reviewer
+d22_wb01.jpg,[Đức - Pose Job 1] Rà trạng thái visible của các điểm đầu và gối,open,Ảnh rất tối nên cần phóng to để xác định điểm nào nhìn rõ,Thủy
+d22_wb03.jpg,[Đức - Pose Job 1] Skeleton của người bên phải đang gán seat S3,confirmed,Box OMS của cùng người là S5 và vị trí ngồi ở bên phải ảnh,Thủy
+d22_wb05.jpg,[Đức - Pose Job 1] Rà trạng thái occluded của các điểm đầu 1–4,open,Tay xách ghế che ngang mặt nên cần xác nhận từng điểm còn đủ căn cứ để đặt,Thủy
+d22_wb17.jpg,[Nam - OMS Job 4] Bản OMS đối chiếu của Quang thiếu box person ở ghế S3,confirmed,Ảnh gốc cho thấy một trẻ ở ghế bên trái và bản của Nam đã có box person cho trẻ,Thủy
+d22_wb18.jpg,[Nam - OMS Job 4] Rà thuộc tính belt của trẻ và box child_seat S5 trong vùng tối,open,Ánh sáng tương phản mạnh nên cần phóng to ảnh để kiểm chứng dây trên người và đường biên ghế bên phải,Thủy
+d22_wb20.jpg,[Nam - OMS Job 4] Box person của trẻ bên phải đang gán seat S3,confirmed,Trẻ ngồi trên ghế trẻ em bên phải ảnh và box child_seat tương ứng mang seat S5,Thủy
