@@ -1,0 +1,29 @@
+image,issue,status,reason,reviewer
+d22_wb01.jpg,Kiểm tra phạm vi pose 17 điểm,confirmed,Lượt kiểm ban đầu có một skeleton person đủ 17 điểm và khớp ghế S3. Bản after đã bỏ skeleton vì mốc đầu không đủ căn cứ theo kết luận rà ảnh bên dưới.,Quang
+d22_wb01.jpg,[Đức - Pose Job 1] Rà trạng thái visible của các điểm đầu và gối,fixed,"Rà ảnh gốc với phóng to và tăng sáng. Vùng mặt và gối vẫn quá tối để đặt mốc có căn cứ. Xếp người S3 OUT_OF_SCOPE, bỏ skeleton khỏi Pose after và giữ box person OMS.",Thủy
+d22_wb02.jpg,Box item S3 khoanh đệm ghế cố định,fixed,"Đối chiếu ảnh gốc và kết cấu đệm băng ghế. Xóa box item b1 ở (252.30, 493.51, 480.80, 640.00) khỏi OMS after.",Lưu Nhật Nam
+d22_wb03.jpg,Kiểm tra phạm vi pose 17 điểm,confirmed,Có hai skeleton person và khớp ghế S3/S5; checker không báo lỗi pose.,Quang
+d22_wb03.jpg,[Đức - Pose Job 1] Skeleton của người bên phải đang gán seat S3,fixed,"Box OMS của cùng người là S5 và vị trí ngồi ở bên phải ảnh. Đối chiếu XML after, skeleton bên phải đã đổi S3 sang S5 và khớp box OMS.",Thủy
+d22_wb04.jpg,Kiểm tra bằng chứng dây an toàn,confirmed,Không thấy rõ dây vai hoặc dây hông trong vùng quan sát được; belt=not_fastened phù hợp với guideline.,Quang
+d22_wb04.jpg,Kiểm tra phạm vi pose 17 điểm,confirmed,Có một skeleton person cho trẻ ở ghế S3; checker không báo lỗi pose.,Quang
+d22_wb04.jpg,Kiểm tra tuổi và ghế trẻ,confirmed,Quan sát ảnh xác nhận có một người nhỏ ngồi ở ghế trẻ; age=child và can_review=true phù hợp với guideline.,Quang
+d22_wb05.jpg,Kiểm tra bằng chứng dây an toàn,confirmed,Không thấy rõ dây vai hoặc dây hông trong vùng quan sát được; belt=not_fastened phù hợp với guideline.,Quang
+d22_wb05.jpg,Kiểm tra phạm vi pose 17 điểm,confirmed,Có một skeleton person cho trẻ ở ghế S3; checker không báo lỗi pose.,Quang
+d22_wb05.jpg,Kiểm tra tuổi và ghế trẻ,confirmed,Quan sát ảnh xác nhận có một người nhỏ ngồi ở ghế trẻ; age=child và can_review=true phù hợp với guideline.,Quang
+d22_wb05.jpg,[Đức - Pose Job 1] Rà trạng thái occluded của các điểm đầu 1–4,fixed,"Tay xách che ngang mặt. Biên trán và phần mặt bên dưới tay xách cho phép ước lượng mốc mũi. Dùng mốc mũi ID 1 từ before với occluded, giữ ID 2–5 outside và bật cờ occluded trên box person S3.",Thủy
+d22_wb08.jpg,R_PENDING: box person được tick can_review (nghi trẻ),confirmed,"Ghế S3:vóc dáng nhỏ, ngồi ghế trẻ em. Đồng ý với nhãn age và can_review của Thủy.",Đức
+d22_wb11.jpg,tat occluded,fixed,"CVAT job #71, issue #2. OMS S5 trong bản after của Quang có occluded=0 (before occluded=1).",Lưu Nhật Nam
+d22_wb11.jpg,tat occluded,fixed,"CVAT job #71, issue #3. OMS S3 trong bản after của Quang có occluded=0 (before occluded=1).",Lưu Nhật Nam
+d22_wb12.jpg,belt để not_fastened,fixed,"CVAT job #71, issue #7. OMS S3 trong bản after của Quang có belt=not_fastened (before belt=unknown).",Lưu Nhật Nam
+d22_wb12.jpg,tat occlude,fixed,"CVAT job #71, issue #4. OMS S3 trong bản after của Quang có occluded=0 (before occluded=1).",Lưu Nhật Nam
+d22_wb13.jpg,chưa label pose,ignored,"CVAT job #73, issue #9. Đã đối chiếu ảnh gốc wb13. Vùng đầu của trẻ ở ghế S3 quá tối, không đủ căn cứ đặt mũi, mắt hoặc tai dù đã phóng to và tăng sáng để xem. Xếp OUT_OF_SCOPE cho Pose, bỏ skeleton khỏi bản after và giữ box person OMS ở S3.",Lưu Nhật Nam
+d22_wb13.jpg,Kiểm tra bằng chứng dây an toàn,confirmed,Người trẻ không có bằng chứng rõ ràng cho dây vai hoặc dây hông đã cài; belt=not_fastened phù hợp với ảnh quan sát được.,Quang
+d22_wb13.jpg,Kiểm tra phân loại item,confirmed,Vật rời ở phía bên phải được giữ ở lớp item tại S5; box không bao gồm bộ phận cố định của xe.,Quang
+d22_wb13.jpg,Kiểm tra tuổi trẻ và ghế,confirmed,Người ở ghế S3 có kích thước nhỏ và nằm trong ghế trẻ; age=child cùng can_review=true là phù hợp; giữ box child_seat ở S3.,Quang
+d22_wb14.jpg,belt để not_fastened,fixed,"CVAT job #71, issue #8. OMS S3 trong bản after của Quang có belt=not_fastened (before belt=unknown).",Lưu Nhật Nam
+d22_wb15.jpg,Kiểm tra bằng chứng dây an toàn,confirmed,Vùng người trẻ và người lớn nhìn thấy không có bằng chứng rõ ràng cho dây vai hoặc dây hông đã cài; belt=not_fastened phù hợp với bằng chứng. Ghi nhận ở lượt trước. Quyết định sau QC cho người lớn S3 được ghi ở mục sửa belt cùng ảnh.,Quang
+d22_wb15.jpg,Kiểm tra tuổi trẻ và ghế,confirmed,Người nhỏ ở ghế S5 phù hợp với age=child và can_review=true; giữ child_seat ở S5 cùng person adult ở S3.,Quang
+d22_wb15.jpg,Sửa belt của person người lớn ở S3,fixed,"Người cúi lệch ra mép trái ảnh; vùng trước vai–hông bị khuất, không đủ căn cứ để xác nhận dây. Đổi not_fastened sang unknown trong OMS after.",Lưu Nhật Nam
+d22_wb17.jpg,[Nam - OMS Job 4] Bản OMS đối chiếu của Quang thiếu box person ở ghế S3,confirmed,Ảnh gốc cho thấy một trẻ ở ghế bên trái và bản của Nam đã có box person cho trẻ,Thủy
+d22_wb18.jpg,[Nam - OMS Job 4] Rà thuộc tính belt của trẻ và box child_seat S5 trong vùng tối,ignored,Quan sát thấy vùng vai–hông của trẻ S3 và không thấy dây vắt chéo. Sau khi tăng sáng thấy biên ghế trẻ em trống bên phải khớp box S5. Giữ belt=not_fastened và box child_seat S5.,Thủy
+d22_wb20.jpg,[Nam - OMS Job 4] Box person của trẻ bên phải đang gán seat S3,fixed,"Trẻ ngồi trên ghế trẻ em bên phải ảnh và box child_seat tương ứng mang seat S5. Đối chiếu XML after, box trẻ đã đổi S3 sang S5 và khớp skeleton Pose.",Thủy

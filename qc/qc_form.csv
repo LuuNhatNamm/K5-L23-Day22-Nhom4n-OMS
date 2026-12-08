@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,"Rà 20 ảnh kèm box. wb03 có hai person S3/S5, wb17 có box trẻ S3 và wb16 chỉ có ghế trống cùng vật rời.",Lưu Nhật Nam
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,wb06 và wb07 có ghế trẻ em trống S3. wb17 và wb18 có cả ghế trống S5. wb20 có ghế trống S3.,Lưu Nhật Nam
+3,Seat đúng seat map và trùng ghế có lý do?,yes,"Checker không báo E_SEAT_LAYOUT hoặc R_DUP_SEAT. wb03 có người ở S3/S5. Box trẻ wb20 là S5, khớp skeleton.",Lưu Nhật Nam
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,8 box child có can_review=true. Ví dụ wb04/S3 và wb15/S5 có trẻ ngồi trong ghế trẻ em. Checker không báo R_CHILD_REVIEW_FLAG.,Lưu Nhật Nam
+5,Belt khớp bằng chứng nhìn thấy?,yes,"wb15/person S3 cúi lệch, vùng trước vai–hông khuất nên đổi belt từ not_fastened sang unknown. wb18/person S3 quan sát được vùng vai–hông và không thấy dây chéo nên giữ not_fastened.",Lưu Nhật Nam
+6,Item đủ cỡ và không phải bộ phận xe?,yes,wb02 đã bỏ box item S3 b1 vì khoanh phần đệm ghế cố định đang được chiếu sáng. wb12 và wb13 giữ box item S5 cho thùng rời. Checker không báo R_SMALL_ITEM.,Lưu Nhật Nam
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,wb05/person S3 đã bật occluded vì tay xách che ngang mặt. wb18/child_seat S5 khớp biên thấy được sau khi tăng sáng. Checker không báo E_BBOX.,Lưu Nhật Nam
+8,Đã lưu và export XML đủ thuộc tính?,yes,4 XML CVAT for images 1.1 khớp manifest 20 ảnh OMS và 8 ảnh Pose mỗi lượt. wb05/ID 1 giữ occluded và wb20/person giữ seat=S5 trong after.,Lưu Nhật Nam
