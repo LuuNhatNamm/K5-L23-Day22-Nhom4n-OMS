@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <image id="5" name="d22_wb06.jpg" width="960" height="640">
+    <box label="child_seat" source="manual" occluded="0" xtl="135.00" ytl="209.94" xbr="404.28" ybr="640.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+  </image>
+  <image id="6" name="d22_wb07.jpg" width="960" height="640">
+    <box label="child_seat" source="manual" occluded="0" xtl="64.59" ytl="329.30" xbr="391.05" ybr="640.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+  </image>
+  <image id="7" name="d22_wb08.jpg" width="960" height="640">
+    <box label="child_seat" source="manual" occluded="0" xtl="133.57" ytl="210.15" xbr="402.62" ybr="640.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+    <box label="person" source="manual" occluded="0" xtl="136.35" ytl="228.70" xbr="355.10" ybr="590.02" z_order="0">
+      <attribute name="seat">S3</attribute>
+      <attribute name="age">child</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">true</attribute>
+    </box>
+    <box label="person" source="manual" occluded="0" xtl="533.80" ytl="173.90" xbr="800.00" ybr="640.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+      <attribute name="age">adult</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">false</attribute>
+    </box>
+  </image>
+  <image id="8" name="d22_wb09.jpg" width="960" height="640">
+    <box label="person" source="manual" occluded="0" xtl="549.44" ytl="142.88" xbr="960.00" ybr="640.00" z_order="0">
+      <attribute name="seat">S5</attribute>
+      <attribute name="age">adult</attribute>
+      <attribute name="belt">not_fastened</attribute>
+      <attribute name="can_review">false</attribute>
+    </box>
+    <box label="child_seat" source="manual" occluded="0" xtl="63.90" ytl="338.20" xbr="380.80" ybr="640.00" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+  </image>
+  <image id="9" name="d22_wb10.jpg" width="960" height="640">
+    <box label="item" source="manual" occluded="0" xtl="154.40" ytl="315.20" xbr="382.57" ybr="527.30" z_order="0">
+      <attribute name="seat">S3</attribute>
+    </box>
+  </image>
+</annotations>
